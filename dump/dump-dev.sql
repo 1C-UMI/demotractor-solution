@@ -11801,7 +11801,6 @@ INSERT INTO `cms_permissions` (`module`, `method`, `owner_id`, `allow`) VALUES
 ('users',	'registrate',	618,	1),
 ('stat',	'tagsCloud',	618,	1),
 ('seo',	'guest',	618,	1),
-('config',	'cron_http_execute',	618,	1),
 ('data',	'618',	618,	1),
 ('data',	'main',	618,	1),
 ('search',	'search',	618,	1),
